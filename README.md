@@ -1,16 +1,48 @@
-## Hi there 👋
+# 👋 안녕하세요, 펌웨어 개발자를 준비 중인 김세민입니다
 
-<!--
-**semin9923/semin9923** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**C 언어로 센서와 장치를 제어하는 펌웨어 개발에 관심이 있습니다.**
 
-Here are some ideas to get you started:
+- 🎯 관심 분야: 펌웨어 · MCU 제어 · BSP
+- 📚 공부 중: C 언어 · 임베디드 시스템
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🔧 주요 프로젝트
+
+### 🏭 STM32 기반 컨베이어벨트 불량품 분류
+트래킹 센서의 입력에 따라 서보모터에 연결한 가이드판을 움직여
+물품의 이동 경로를 바꾸는 기능을 구현했습니다. LCD 제어도 담당했습니다.
+
+`STM32` `트래킹 센서` `서보모터` `LCD`
+
+> 코드와 동작 사진을 정리해 프로젝트 저장소를 추가할 예정입니다.
+
+### 🚲 자전거 낙상 감지
+자전거 통신 시스템 팀 프로젝트에서 MPU6050을 이용한
+낙상 감지 기능을 담당했습니다.
+
+`MPU6050` `센서 데이터`
+
+> 담당 코드와 동작 과정을 정리해 프로젝트 저장소를 추가할 예정입니다.
+
+### 🏋️ HomeTrainer · 팀 프로젝트
+운동 영상을 분석해 동작을 평가하는 프로그램입니다.
+시연에 사용할 영상 자료를 조사했고, PC에서 실행 결과를 시연했습니다.
+
+[팀 프로젝트 저장소](https://github.com/jeminanda/hometrainer)
+
+---
+
+## 🏅 수상 및 활동
+
+- **2025 자기설계 마이크로디그리 개발 경진대회 대상** · 코어브릿지 팀
+  - 디스플레이 자동화 교육과정의 신규 교과목 학습 목차 구성 및 개설 필요성 정리
+
+---
+
+## 🧩 기초 실습
+
+- **비접촉 스마트 도어락:** 센서와 버튼 입력을 이용해 번호를 저장하고
+  세그먼트에 표시하는 기초 과제
+- **C 언어 연습:** [C_basic 저장소](https://github.com/semin9923/C_basic)
+- **알고리즘 풀이:** [coding 저장소](https://github.com/semin9923/coding)
